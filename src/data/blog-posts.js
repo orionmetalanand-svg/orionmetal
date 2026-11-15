@@ -1245,4 +1245,75 @@ Phone: [0402 208 011](tel:+61402208011)`,
     publishedAt: "2026-11-16T00:00:00.000Z",
     isPublished: true,
   },
+  {
+    id: "24-hour-sheet-metal-quote-melbourne",
+    slug: "24-hour-sheet-metal-quote-melbourne",
+    title: "How to Get a 24-Hour Sheet Metal Quote in Melbourne (What to Send)",
+    excerpt:
+      "The drawing, material, thickness, quantity and finish details Moorabbin fabricators need to quote laser cutting, bending, enclosures and powder coating within 24 hours.",
+    content: `A **24-hour sheet metal quote in Melbourne** is only possible when the brief is complete. Missing alloy, thickness or a flat pattern is what turns a same-day quote into a week of emails.
+
+Orion Metal Industries quotes commercial laser cutting, [bending](/blog/sheet-metal-bending-pressing-melbourne-moorabbin), [enclosures](/blog/custom-sheet-metal-enclosures-melbourne) and [powder coating](/blog/powder-coating-melbourne-moorabbin) from **1A Bibby Ct, Moorabbin**. This is the checklist we use.
+
+![Technical drawings and CAD files for a sheet metal fabrication quote](/images/blog/sheet-metal-drawings-dxf-quote.jpg)
+
+## What to send (minimum)
+
+| Item | Why it matters |
+|---|---|
+| **File** — DXF, DWG, STEP or dimensioned PDF | Laser and brake programs come from the file, not a photo of a whiteboard |
+| **Material** | Mild steel, zincanneal, galvanised, stainless, [aluminium](/blog/aluminium-sheet-metal-fabrication-melbourne) (include alloy if known) |
+| **Thickness** | Changes cut time, bend radius and powder-coat cost |
+| **Quantity** | Prototype vs batch — we quote both if you ask |
+| **Finish** | Raw, deburred, or powder coat with Dulux / Interpon / RAL code |
+| **Delivery** | Moorabbin pickup or suburb (Dandenong, Clayton, Victoria freight) |
+
+Email [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au) or use the [contact form](/contact).
+
+## File rules that speed the quote up
+
+- One part per file, or a clear drawing pack with part names
+- Holes and cutouts in the **flat pattern**, not only on a 3D screenshot
+- Bend lines and angles shown (or a STEP we can unfold)
+- Hardware called out — hinges, locks, PEM nuts, gland plates
+- Indoor vs outdoor if it will be coated
+
+A photo of a sample helps. It does not replace a drawing for a priced enclosure.
+
+![Laser cut sheet metal batch ready for bending and finishing](/images/blog/laser-cut-sheet-metal-batch.jpg)
+
+## What delays a 24-hour quote
+
+- “Quote aluminium or steel, whichever is cheaper” with no thickness
+- Catalogue screenshots with no overall size
+- Powder coat “to match the office” with no colour code
+- Assemblies with no weld vs fold notes
+- Quantities marked TBA on a rush RFQ
+
+We will still ask one clarifying question rather than guess — guessing is how first-offs fail.
+
+## What you get back
+
+For standard profiles, brackets and documented enclosures we aim to return **price, lead time and any DFM notes within 24 hours** of a complete pack. Complex cabinets may need a short follow-up before the number is firm.
+
+Related: [benefits of sheet metal fabrication](/blog/benefits-of-sheet-metal-fabrication) · [fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin).
+
+![Sheet metal fabrication workshop in Moorabbin — quoting and production under one roof](/images/blog/fabrication-quote-workshop.jpg)
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/sheet-metal-drawings-dxf-quote.jpg",
+    author: "Orion Metal Industries",
+    tags: [
+      "24 hour sheet metal quote Melbourne",
+      "sheet metal quote Moorabbin",
+      "DXF quote laser cutting",
+      "custom enclosure quote Melbourne",
+    ],
+    metaTitle: "24-Hour Sheet Metal Quote Melbourne | What to Send | Moorabbin",
+    metaDescription:
+      "Get a sheet metal quote in 24 hours from Moorabbin — what files, material, thickness and powder coat details to send for laser cutting, bending and enclosures in Melbourne.",
+    publishedAt: "2026-11-16T00:00:00.000Z",
+    isPublished: true,
+  },
 ];
