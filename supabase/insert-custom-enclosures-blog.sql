@@ -65,8 +65,8 @@ Maps: [Google Business Profile](https://maps.app.goo.gl/MPaKN8kjunEFjmin8)
 Read related guides: [laser cutting Melbourne](/blog/laser-cutting-melbourne-guide) · [powder coating Melbourne](/blog/powder-coating-melbourne-moorabbin)$post$,
   '/images/services/cnc-laser-cutting-machine.jpeg',
   ARRAY['custom sheet metal enclosures Melbourne','sheet metal enclosure fabrication Melbourne','custom metal enclosures','kiosk enclosure Melbourne','powder coated enclosures Melbourne'],
-  'Custom Sheet Metal Enclosure Fabrication Melbourne | Moorabbin',
-  'Custom sheet metal enclosure fabrication in Melbourne — kiosk housings, cabinets and control boxes laser cut, bent and powder coated in Moorabbin. Send drawings for a quote in 24 hours.',
+  'Melbourne Custom Sheet Metal Enclosures | Quote in 24 Hours',
+  'Melbourne custom sheet metal enclosures from Moorabbin — kiosk housings and cabinets laser cut, bent and powder coated. Send DXF or STEP. Quote in 24 hours.',
   TRUE,
   '2026-10-08T00:00:00.000Z'
 )

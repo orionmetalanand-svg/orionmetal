@@ -51,6 +51,7 @@ export const company = {
     instagram: "https://www.instagram.com/orionmetalindustries/",
     facebook:
       "https://www.facebook.com/people/Orion-Metal-Industries-Pty-Ltd/61594591923757/",
+    linkedin: "https://www.linkedin.com/company/orion-metal-industries-australia/",
   },
   location: {
     lat: -37.9369,

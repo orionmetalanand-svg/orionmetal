@@ -58,6 +58,7 @@ export function getOrganizationSchema() {
       company.googleBusinessUrl,
       company.social?.instagram,
       company.social?.facebook,
+      company.social?.linkedin,
     ].filter(Boolean),
     priceRange: "$$",
   };
