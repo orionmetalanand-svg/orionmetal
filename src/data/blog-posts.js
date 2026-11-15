@@ -1154,4 +1154,95 @@ Orion Metal Industries fabricates and finishes commercial sheet metal at **1A Bi
     publishedAt: "2026-11-06T00:00:00.000Z",
     isPublished: true,
   },
+  {
+    id: "aluminium-sheet-metal-fabrication-melbourne",
+    slug: "aluminium-sheet-metal-fabrication-melbourne",
+    title: "Aluminium Sheet Metal Fabrication Melbourne: Laser Cut, Bent and Powder Coated",
+    excerpt:
+      "When Melbourne buyers should specify aluminium instead of steel — alloys, laser cutting, press brake radii, powder coating and what to send for a 24-hour quote from Moorabbin.",
+    content: `**Aluminium sheet metal fabrication in Melbourne** is the right call when weight, corrosion or a non-magnetic enclosure matters more than the extra care aluminium needs on the press brake. Orion Metal Industries fabricates aluminium at **1A Bibby Ct, Moorabbin** — south-east Melbourne — alongside steel: CNC laser cutting, bending, welding, finishing and [in-house powder coating](/blog/powder-coating-melbourne-moorabbin).
+
+This guide is for commercial and industrial buyers comparing aluminium vs mild steel for enclosures, covers, brackets and panels.
+
+![Aluminium sheet metal fabrication in a Melbourne industrial workshop](/images/blog/aluminium-sheet-metal-fabrication.webp)
+
+## Why specify aluminium
+
+Choose aluminium when the job needs:
+
+- **Lower weight** — kiosk housings, wall-mounted cabinets, transportable covers
+- **Corrosion resistance** without galvanising (marine-adjacent, wash-down, outdoor)
+- **Non-magnetic** boxes for certain electrical or instrumentation builds
+- **Heat dissipation** on some equipment covers (confirm with your designer)
+
+Mild steel is still cheaper and stiffer at the same thickness. If the part is a heavy door or a large floor-standing cabinet, 2 mm steel often outperforms 2 mm aluminium. Thickness and alloy must be decided together.
+
+## Alloys and thickness we commonly quote
+
+Send the **alloy** on the drawing, not only “aluminium”:
+
+| Typical use | Notes |
+|---|---|
+| 5000-series sheet | Good general fabrication and corrosion resistance |
+| 6000-series | Common for profiles and some sheet; check bend rating |
+| 1.5–2 mm | Light covers, small boxes |
+| 3 mm | Stiffer panels and larger doors — confirm minimum bend radius |
+
+Aluminium work-hardens. Tight “steel” radii on the CAD model often crack. We check this at quote stage — see [sheet metal bending in Melbourne](/blog/sheet-metal-bending-pressing-melbourne-moorabbin).
+
+## Laser cutting aluminium
+
+Fibre laser cutting aluminium is standard commercial work. Reflectivity and heat mean pierce and feed rates differ from mild steel. Holes, vent patterns and outer profiles can still be cut in one program — the same benefit as [laser cutting steel](/blog/laser-cutting-melbourne-guide).
+
+![Laser cut aluminium sheet metal parts — precision profiles and holes](/images/blog/aluminium-laser-cut-parts.jpg)
+
+Deburr and edge break still matter before powder coat. Soft alloy marks easily; handling and film (if specified) should be on the brief for show faces.
+
+## Bending, welding and hardware
+
+Press brake aluminium needs:
+
+- A **realistic inside radius** (often larger than steel of the same thickness)
+- Tooling that does not mark visible flanges
+- Bend sequence that does not collide on boxes and return lips
+
+Welding aluminium is a different procedure to mild steel (cleanliness, filler, distortion). If the enclosure can be folded and fastened instead of fully welded, say so — it can reduce heat distortion on thin sheet.
+
+## Powder coating aluminium
+
+Aluminium takes powder well when pretreatment is correct. Colour can still be Dulux, Interpon or RAL. Bare bonding faces for earthing must be **masked**, same as steel [electrical enclosures](/blog/custom-electrical-enclosures-melbourne).
+
+![Powder coated aluminium enclosure — durable finish for Melbourne commercial jobs](/images/blog/aluminium-enclosure-powder-coat.jpg)
+
+Outdoor aluminium + powder coat is a system: alloy, prep, film thickness and colour. State indoor vs outdoor on the RFQ.
+
+## What to send for a 24-hour quote
+
+1. DXF, DWG, STEP or PDF  
+2. Alloy and thickness (not only “aluminium”)  
+3. Quantity — prototype vs batch  
+4. Finish — raw, powder coat colour code, or mill finish  
+5. Indoor / outdoor  
+6. Delivery suburb (Moorabbin pickup or Dandenong / Clayton / Victoria freight)
+
+[Contact us](/contact) or email info@orionmetalindustries.com.au.
+
+Related: [custom sheet metal enclosures Melbourne](/blog/custom-sheet-metal-enclosures-melbourne) · [benefits of sheet metal fabrication](/blog/benefits-of-sheet-metal-fabrication) · [south-east Melbourne fabrication](/blog/sheet-metal-fabrication-dandenong-south-east-melbourne).
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/aluminium-sheet-metal-fabrication.webp",
+    author: "Orion Metal Industries",
+    tags: [
+      "aluminium sheet metal fabrication Melbourne",
+      "aluminium fabrication Moorabbin",
+      "laser cut aluminium Melbourne",
+      "aluminium enclosure powder coating",
+    ],
+    metaTitle: "Aluminium Sheet Metal Fabrication Melbourne | Moorabbin",
+    metaDescription:
+      "Aluminium sheet metal fabrication in Moorabbin, south-east Melbourne — laser cutting, bending and powder coating for enclosures, covers and brackets. Quotes within 24 hours.",
+    publishedAt: "2026-11-16T00:00:00.000Z",
+    isPublished: true,
+  },
 ];
