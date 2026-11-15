@@ -8,14 +8,14 @@ VALUES (
   'When Melbourne buyers should specify aluminium instead of steel — alloys, laser cutting, press brake radii, powder coating and what to send for a 24-hour quote from Moorabbin.',
   $post$Aluminium sheet metal fabrication in Melbourne is the right call when weight, corrosion or a non-magnetic enclosure matters. Orion Metal Industries fabricates aluminium at 1A Bibby Ct, Moorabbin — laser cutting, bending, welding and in-house powder coating.
 
-![Aluminium fabrication](/images/blog/aluminium-sheet-metal-fabrication.webp)
+![Aluminium fabrication](/images/blog/aluminium-sheet-metal-fabrication.jpg)
 
 Send alloy, thickness, DXF/DWG/STEP/PDF and colour code for a quote within 24 hours. [Contact](/contact).
 
 ![Laser cut aluminium](/images/blog/aluminium-laser-cut-parts.jpg)
 
 ![Powder coated aluminium enclosure](/images/blog/aluminium-enclosure-powder-coat.jpg)$post$,
-  '/images/blog/aluminium-sheet-metal-fabrication.webp',
+  '/images/blog/aluminium-sheet-metal-fabrication.jpg',
   ARRAY['aluminium sheet metal fabrication Melbourne','aluminium fabrication Moorabbin','laser cut aluminium Melbourne'],
   'Aluminium Sheet Metal Fabrication Melbourne | Moorabbin',
   'Aluminium sheet metal fabrication in Moorabbin, south-east Melbourne — laser cutting, bending and powder coating for enclosures, covers and brackets. Quotes within 24 hours.',

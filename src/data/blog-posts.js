@@ -1164,7 +1164,7 @@ Orion Metal Industries fabricates and finishes commercial sheet metal at **1A Bi
 
 This guide is for commercial and industrial buyers comparing aluminium vs mild steel for enclosures, covers, brackets and panels.
 
-![Aluminium sheet metal fabrication in a Melbourne industrial workshop](/images/blog/aluminium-sheet-metal-fabrication.webp)
+![Aluminium sheet metal fabrication in a Melbourne industrial workshop](/images/blog/aluminium-sheet-metal-fabrication.jpg)
 
 ## Why specify aluminium
 
@@ -1231,7 +1231,7 @@ Related: [custom sheet metal enclosures Melbourne](/blog/custom-sheet-metal-encl
 
 **Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
 Phone: [0402 208 011](tel:+61402208011)`,
-    coverImage: "/images/blog/aluminium-sheet-metal-fabrication.webp",
+    coverImage: "/images/blog/aluminium-sheet-metal-fabrication.jpg",
     author: "Orion Metal Industries",
     tags: [
       "aluminium sheet metal fabrication Melbourne",
