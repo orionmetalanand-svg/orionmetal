@@ -551,9 +551,9 @@ Read related guides: [laser cutting Melbourne](/blog/laser-cutting-melbourne-gui
       "powder coated enclosures Melbourne",
       "custom fabrication Melbourne",
     ],
-    metaTitle: "Melbourne Custom Sheet Metal Enclosures | Quote in 24 Hours",
+    metaTitle: "Custom Sheet Metal Enclosures Melbourne | Fabricated to Drawing",
     metaDescription:
-      "Melbourne custom sheet metal enclosures from Moorabbin — kiosk housings and cabinets laser cut, bent and powder coated. Send DXF or STEP. Quote in 24 hours.",
+      "Custom sheet metal enclosure fabrication in Melbourne — laser cut, press brake bent, welded and powder coated to your drawing. Commercial and industrial. Quote within 24 hours from Moorabbin.",
     publishedAt: "2026-10-08T00:00:00.000Z",
     isPublished: true,
   },
