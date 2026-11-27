@@ -864,7 +864,7 @@ South-east Melbourne clients choose a local workshop to:
 - **Approve first articles** in person before batch production
 - **Add powder coating and assembly** without extra freight between suppliers
 
-Read more: [sheet metal fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin) · [laser cutting Melbourne](/blog/laser-cutting-melbourne-guide).
+Read more: [sheet metal fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin) · [laser cutting Melbourne](/blog/laser-cutting-melbourne-guide) · [metal pressing Melbourne](/blog/metal-pressing-melbourne).
 
 ## Request a quote
 
@@ -957,7 +957,7 @@ Include:
 
 Queries such as **metal fabrication near me**, **steel fabrication Moorabbin** and **laser cutting Dandenong** all point at the same need: a workshop that can visit, inspect and deliver in the south-east.
 
-Read more: [sheet metal fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin).
+Read more: [sheet metal fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin) · [steel fabrication Dandenong South](/blog/steel-fabrication-dandenong-south).
 
 ## Request a quote
 
@@ -1300,7 +1300,7 @@ We will still ask one clarifying question rather than guess — guessing is how 
 
 For standard profiles, brackets and documented enclosures we aim to return **price, lead time and any DFM notes within 24 hours** of a complete pack. Complex cabinets may need a short follow-up before the number is firm.
 
-Related: [benefits of sheet metal fabrication](/blog/benefits-of-sheet-metal-fabrication) · [fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin).
+Related: [benefits of sheet metal fabrication](/blog/benefits-of-sheet-metal-fabrication) · [fabrication near me — Moorabbin](/blog/sheet-metal-fabrication-near-me-moorabbin) · [laser, bending and powder coating under one roof](/blog/laser-cutting-bending-powder-coating-melbourne).
 
 ![Sheet metal fabrication workshop in Moorabbin — quoting and production under one roof](/images/blog/fabrication-quote-workshop.jpg)
 
@@ -1318,6 +1318,348 @@ Phone: [0402 208 011](tel:+61402208011)`,
     metaDescription:
       "Get a sheet metal quote in 24 hours from Moorabbin — what files, material, thickness and powder coat details to send for laser cutting, bending and enclosures in Melbourne.",
     publishedAt: "2026-11-16T00:00:00.000Z",
+    isPublished: true,
+  },
+  {
+    id: "steel-fabrication-dandenong-south",
+    slug: "steel-fabrication-dandenong-south",
+    title: "Steel Fabrication Dandenong South: Laser Cut, Bent and Coated Nearby",
+    excerpt:
+      "Steel fabrication for Dandenong South, Dandenong and Keysborough plants — CNC laser cutting, press brake work and powder coating from a Moorabbin workshop on the same south-east corridor.",
+    content: `**Steel fabrication Dandenong South** usually means mild steel or stainless parts that have to fit a plant, dock or OEM line in Melbourne’s south-east — not a catalogue bracket. Orion Metal Industries fabricates at **1A Bibby Ct, Moorabbin VIC 3189**, a short run to Dandenong South, Dandenong, Keysborough and Springvale.
+
+This page is for buyers searching **steel fabrication Dandenong**, **steel fabricators Dandenong** or **steel fabrication Dandenong South** who need cutting, bending and finishing without sending work across the city twice.
+
+![Steel fabrication workshop serving Dandenong South and south-east Melbourne](/images/blog/steel-fabrication-workshop-melbourne.jpg)
+
+## Why Dandenong South jobs stay local
+
+Dandenong South is packed with manufacturers, warehouses and equipment builders. Steel parts fail the job when:
+
+- Hole positions drift after a second supplier bends the blank
+- Freight between a laser shop and a coater marks show faces
+- First-off samples take a week because the fabricator is on the other side of Melbourne
+
+A Moorabbin workshop on the same corridor means **local pickup**, first-article checks and batch dispatch on EastLink / South Road runs. For suburb-by-suburb coverage see [sheet metal fabrication for Dandenong and the south-east](/blog/sheet-metal-fabrication-dandenong-south-east-melbourne).
+
+## What we fabricate for Dandenong-area steel jobs
+
+- **Laser-cut plates, flanges and bracket blanks** — profiles and holes in one program
+- **Press brake channels, trays and enclosure bodies**
+- **Welded brackets, frames and equipment covers**
+- **Powder-coated cabinets and guards** (Dulux, Interpon, RAL)
+
+![Laser cut steel plates in a production batch](/images/blog/laser-cut-steel-plates-batch-factory.jpg)
+
+Mild steel and zincanneal are the usual commercial grades. Stainless is quoted when the drawing calls it up. Aluminium is a separate spec — see [aluminium fabrication Melbourne](/blog/aluminium-sheet-metal-fabrication-melbourne).
+
+## Process (one workshop)
+
+**1. Drawing review** — DXF, DWG, STEP or PDF. Material, thickness, quantity, finish, delivery suburb.
+
+**2. CNC laser cutting** — outer profile, slots and holes together. Typical commercial accuracy ±0.1 mm on the cut.
+
+**3. Press brake bending** — folds to the drawing, not a separate “pressing shop” PO.
+
+**4. Welding and hardware** — where the brief needs seams, rails, hinges or PEM fasteners.
+
+**5. In-house powder coating** — then pack for Dandenong South delivery or Moorabbin pickup.
+
+![Welded steel brackets ready for industrial install](/images/blog/welded-steel-brackets-industrial.jpg)
+
+[quote-cta]
+
+## Steel fabrication vs sheet metal fabrication
+
+On Google these phrases overlap. In the workshop:
+
+- **Steel fabrication** here means **sheet and plate work** — laser, brake, weld, coat — not structural beams or site welding
+- **Sheet metal** is the same line of work at lighter gauges
+
+If you need structural steel erection, that is a different trade. If you need **laser-cut and folded steel parts** for a Dandenong South plant, this is the work we quote.
+
+## What to send for a 24-hour quote
+
+- File: DXF, DWG, STEP or dimensioned PDF
+- Material and thickness
+- Quantity (prototype and batch if both are possible)
+- Finish — raw, deburred, or powder coat colour code
+- Delivery — Dandenong South, Keysborough, or pickup at Moorabbin
+
+[Contact Orion Metal Industries](/contact) or email [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au).
+
+Related: [laser cutting Melbourne](/blog/laser-cutting-melbourne-guide) · [press brake bending](/blog/sheet-metal-bending-pressing-melbourne-moorabbin) · [powder coating Moorabbin](/blog/powder-coating-melbourne-moorabbin).
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/steel-fabrication-workshop-melbourne.jpg",
+    author: "Orion Metal Industries",
+    tags: [
+      "steel fabrication Dandenong South",
+      "steel fabrication Dandenong",
+      "steel fabricators Dandenong",
+      "metal fabrication Dandenong South",
+    ],
+    metaTitle: "Steel Fabrication Dandenong South | Laser Cut and Bent",
+    metaDescription:
+      "Steel fabrication for Dandenong South and Dandenong — CNC laser cutting, press brake bending and powder coating from Moorabbin on the same south-east corridor. Quotes in 24 hours.",
+    publishedAt: "2026-11-27T00:00:00.000Z",
+    isPublished: true,
+  },
+  {
+    id: "metal-pressing-melbourne",
+    slug: "metal-pressing-melbourne",
+    title: "Metal Pressing Melbourne: Press Brake Forming, Not Stamping Dies",
+    excerpt:
+      "What Melbourne buyers mean by metal pressing and steel pressing — press brake forming of laser-cut sheet for brackets, channels and enclosure bodies in Moorabbin.",
+    content: `**Metal pressing Melbourne** and **steel pressing** are search terms for formed sheet — not always a high-tonnage stamping die. At Orion Metal Industries, pressing on commercial sheet means **press brake forming**: a punch and die fold a laser-cut blank to the angles on your drawing.
+
+Workshop: **1A Bibby Ct, Moorabbin VIC 3189**, south-east Melbourne.
+
+![Press brake metal pressing in a Melbourne fabrication workshop](/images/blog/press-brake-metal-pressing-melbourne.jpg)
+
+## Pressing vs bending vs folding
+
+Australian RFQs mix the words:
+
+- **Sheet metal bending / folding** — press brake folds
+- **Metal pressing / steel pressing** — often the same brake work on thin to medium sheet
+- **Stamping** — dedicated dies for very high volume. We do **not** sell stamping-die production. If your quantity is tens or hundreds of folded parts, brake pressing is usually the right process.
+
+For a process walkthrough see [sheet metal bending and pressing in Melbourne](/blog/sheet-metal-bending-pressing-melbourne-moorabbin).
+
+## Typical pressed / folded parts
+
+- Multi-fold **brackets and mounting plates**
+- **Channels, trays and cable covers**
+- **Enclosure bodies** and return lips
+- Frame sections for cabinets and kiosks
+
+![Pressed steel brackets from press brake forming](/images/blog/pressed-steel-brackets-workshop.jpg)
+
+## How we press a part
+
+The blank is [laser cut](/blog/laser-cutting-melbourne-guide) with bend relief and holes in the flat. Tooling is chosen for thickness and inside radius. First-offs can be checked before a batch. Formed parts can go to weld, hardware and [powder coating](/blog/powder-coating-melbourne-moorabbin) without another supplier.
+
+![Sheet metal folding on a press brake](/images/blog/sheet-metal-folding-press-brake.jpg)
+
+[quote-cta]
+
+## What to put on the RFQ
+
+- DXF, DWG, STEP or PDF with **bend angles**
+- Material and thickness (mild steel, zincanneal, aluminium, stainless)
+- Number of bends and any tight radii
+- Quantity and finish
+- Delivery suburb
+
+Missing bend angles is the usual delay. A STEP we can unfold is fine.
+
+[Contact us](/contact) · [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au)
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/press-brake-metal-pressing-melbourne.jpg",
+    author: "Orion Metal Industries",
+    tags: [
+      "metal pressing Melbourne",
+      "steel pressing Melbourne",
+      "sheet metal pressing",
+      "press brake forming Moorabbin",
+    ],
+    metaTitle: "Metal Pressing Melbourne | Press Brake Steel Forming",
+    metaDescription:
+      "Metal pressing and steel pressing in Melbourne — press brake forming of laser-cut sheet for brackets, channels and enclosure bodies in Moorabbin. Quotes within 24 hours.",
+    publishedAt: "2026-11-27T01:00:00.000Z",
+    isPublished: true,
+  },
+  {
+    id: "sheet-metal-workshop-melbourne",
+    slug: "sheet-metal-workshop-melbourne",
+    title: "Sheet Metal Workshop Melbourne: Moorabbin Laser, Brake and Coat",
+    excerpt:
+      "A south-east Melbourne sheet metal workshop at 1A Bibby Ct, Moorabbin — CNC laser cutting, press brake, welding and in-house powder coating for commercial batches.",
+    content: `A **sheet metal workshop in Melbourne** is where drawings become parts: cut, folded, joined and finished. Orion Metal Industries is that workshop at **1A Bibby Ct, Moorabbin VIC 3189** — not a sales office in front of subcontracted laser time.
+
+Buyers searching **Melbourne sheet metal workshop**, **sheet metal workshop Melbourne** or **fabrication workshop near me** usually want one address they can visit.
+
+![Sheet metal workshop interior — Moorabbin Melbourne](/images/blog/sheet-metal-workshop-interior-melbourne.jpg)
+
+## What is on the floor
+
+- **CNC fibre laser** — steel, stainless and aluminium sheet profiles
+- **Press brake** — [bending and pressing](/blog/sheet-metal-bending-pressing-melbourne-moorabbin)
+- **Weld and assembly** — cabinets, frames, hardware
+- **Powder coating booth** — [in-house coating](/blog/powder-coating-melbourne-moorabbin)
+
+![CNC fibre laser cutting steel sheet in the Moorabbin workshop](/images/blog/cnc-fibre-laser-cutting-steel.jpg)
+
+That mix is what “full-service” means. A laser-only room still needs a bender and a coater. Each extra site adds a PO and a chance to mark the part.
+
+## Who the workshop is for
+
+Commercial and industrial clients across **Moorabbin, Cheltenham, Braeside, Clayton, Dandenong, Keysborough and Greater Melbourne**. Typical work: [custom enclosures](/blog/custom-sheet-metal-enclosures-melbourne), brackets, panels, kiosk housings and coated covers.
+
+Site visits for first-offs are practical because the plant is in the south-east, not a two-hour freight loop.
+
+![Powder coating booth for fabricated metal parts](/images/blog/powder-coating-booth-metal-parts.jpg)
+
+[quote-cta]
+
+## How to work with the workshop
+
+Send DXF, DWG, STEP or PDF with material, thickness, quantity and finish. We aim to quote within **24 hours** when the pack is complete — [what to send](/blog/24-hour-sheet-metal-quote-melbourne).
+
+Pickup from Moorabbin is available. Delivery across Melbourne and Victoria is quoted with the job.
+
+[Contact](/contact) · [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au)
+
+Maps: [Google Business Profile](https://maps.app.goo.gl/MPaKN8kjunEFjmin8)
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/sheet-metal-workshop-interior-melbourne.jpg",
+    author: "Orion Metal Industries",
+    tags: [
+      "sheet metal workshop Melbourne",
+      "Melbourne sheet metal workshop",
+      "fabrication workshop Moorabbin",
+      "sheet metal shop Melbourne",
+    ],
+    metaTitle: "Sheet Metal Workshop Melbourne | Moorabbin Fabrication",
+    metaDescription:
+      "Sheet metal workshop in Moorabbin, Melbourne — CNC laser cutting, press brake bending, welding and in-house powder coating. Visit 1A Bibby Ct. Quotes within 24 hours.",
+    publishedAt: "2026-11-27T02:00:00.000Z",
+    isPublished: true,
+  },
+  {
+    id: "laser-cutting-bending-powder-coating-melbourne",
+    slug: "laser-cutting-bending-powder-coating-melbourne",
+    title: "Laser Cutting, Bending and Powder Coating Under One Roof in Melbourne",
+    excerpt:
+      "Why Melbourne commercial buyers keep CNC laser cutting, press brake bending and powder coating in one Moorabbin workshop — fewer freight legs, tighter fits, one quote.",
+    content: `**Laser cutting, bending and powder coating under one roof** is the practical answer when a Melbourne job is more than a flat blank. Split those three steps across suppliers and you pay for extra freight, extra handling and extra chances that a hole no longer lines up after the fold and the coat.
+
+Orion Metal Industries runs those processes at **1A Bibby Ct, Moorabbin VIC 3189**.
+
+![Full-service metal fabrication workshop — laser, press brake and finishing](/images/blog/full-service-metal-fabrication-workshop.jpg)
+
+## What “one roof” actually saves
+
+- **One program** — laser nest and bend relief are planned together
+- **One first-off** — check cut, fold and colour before the batch
+- **One quote** — cutting + forming + [powder coating](/blog/powder-coating-melbourne-moorabbin) on the same RFQ
+- **Less transit damage** on coated doors, lids and enclosure faces
+
+If you only need a nest of flats, a laser-only shop can be enough. If the part is an [enclosure](/blog/custom-sheet-metal-enclosures-melbourne), a folded bracket set or a coated cabinet, splitting the line is where jobs slip.
+
+## The three steps
+
+**Laser cutting** — fibre laser profiles, vents and holes. Guide: [laser cutting Melbourne](/blog/laser-cutting-melbourne-guide).
+
+**Bending** — press brake folds. Guide: [sheet metal bending Melbourne](/blog/sheet-metal-bending-pressing-melbourne-moorabbin).
+
+**Powder coating** — prep, coat, cure on site. Colour to Dulux, Interpon or RAL. Mask earth points when the drawing says so.
+
+![Powder coated steel enclosure from in-house finishing](/images/blog/powder-coated-steel-enclosure-factory.jpg)
+
+## After the coat
+
+Hardware, assembly and pack happen on the same floor so coated faces are not thrown back on a truck between shops.
+
+![Sheet metal assembly after laser cutting, bending and coating](/images/blog/sheet-metal-assembly-workshop.jpg)
+
+[quote-cta]
+
+## Who this is for
+
+OEMs, electrical contractors, shopfitters and plant engineers in **south-east Melbourne** (Moorabbin, Dandenong, Clayton, Braeside) who want one supplier for a finished part.
+
+Send DXF, DWG, STEP or PDF with material, thickness, quantity and colour code. [24-hour quote checklist](/blog/24-hour-sheet-metal-quote-melbourne).
+
+[Contact](/contact) · [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au)
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/full-service-metal-fabrication-workshop.jpg",
+    author: "Orion Metal Industries",
+    tags: [
+      "laser cutting bending powder coating Melbourne",
+      "full service sheet metal fabrication",
+      "fabrication under one roof Melbourne",
+      "in-house powder coating Moorabbin",
+    ],
+    metaTitle: "Laser Cutting, Bending & Powder Coating Melbourne | One Roof",
+    metaDescription:
+      "CNC laser cutting, press brake bending and powder coating under one roof in Moorabbin, Melbourne. One quote, one first-off, finished parts. Quotes within 24 hours.",
+    publishedAt: "2026-11-27T03:00:00.000Z",
+    isPublished: true,
+  },
+  {
+    id: "precision-sheet-metal-fabrication-melbourne",
+    slug: "precision-sheet-metal-fabrication-melbourne",
+    title: "Precision Sheet Metal Fabrication Melbourne: Holes, Folds and Fit",
+    excerpt:
+      "What precision sheet metal means on commercial jobs in Melbourne — laser accuracy, bend allowance, hardware and powder-coat thickness from a Moorabbin workshop.",
+    content: `**Precision sheet metal fabrication in Melbourne** is not a slogan. It is whether the gland still fits after the fold, whether a batch of doors shuts the same, and whether powder coat thickness was allowed for on mating faces.
+
+Orion Metal Industries fabricates to drawing at **1A Bibby Ct, Moorabbin VIC 3189**.
+
+![Precision laser cut sheet metal parts](/images/blog/precision-laser-cut-sheet-metal-parts.jpg)
+
+## Where precision is won or lost
+
+**Cutting** — CNC fibre laser holds hole and profile positions tightly on the flat. That is the start of [laser cutting](/blog/laser-cutting-melbourne-guide), not the whole job.
+
+**Folding** — bend allowance must be in the flat pattern. If the CAD “looks square” but the developed length is wrong, the box is long or short. See [press brake bending](/blog/sheet-metal-bending-pressing-melbourne-moorabbin).
+
+**Hardware** — PEM nuts, hinges and locks need hole sizes that still work after coating.
+
+**Finish** — powder coat adds film. Tight lids and earth bosses must be specified, not hoped for.
+
+![Close-up laser cut steel holes and flanges](/images/blog/close-up-laser-cut-steel-flanges.jpg)
+
+## Typical precision work
+
+- [Custom sheet metal enclosures](/blog/custom-sheet-metal-enclosures-melbourne) with aligned apertures
+- Chassis and covers with repeating hole patterns
+- Bracket sets that must stack in a jig
+- First-off approval before a production batch
+
+![Precision bent metal enclosure chassis](/images/blog/precision-bent-metal-enclosure-chassis.jpg)
+
+[quote-cta]
+
+## How we quote precision jobs
+
+Send DXF, DWG or STEP plus:
+
+- Critical dimensions and tolerances (not “make it precise” on every edge)
+- Material and thickness
+- Quantity
+- Finish and any **masking**
+- Whether a first-off is required before the rest of the batch
+
+We aim to return a quote within **24 hours** when that pack is complete.
+
+[Contact](/contact) · [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au)
+
+Related: [benefits of sheet metal fabrication](/blog/benefits-of-sheet-metal-fabrication) · [sheet metal workshop Melbourne](/blog/sheet-metal-workshop-melbourne).
+
+**Orion Metal Industries Pty Ltd · 1A Bibby Ct, Moorabbin VIC 3189**  
+Phone: [0402 208 011](tel:+61402208011)`,
+    coverImage: "/images/blog/precision-laser-cut-sheet-metal-parts.jpg",
+    author: "Orion Metal Industries",
+    tags: [
+      "precision sheet metal fabrication Melbourne",
+      "precision metal fabrication Melbourne",
+      "precision sheet metal Moorabbin",
+      "laser cut sheet metal accuracy",
+    ],
+    metaTitle: "Precision Sheet Metal Fabrication Melbourne | Moorabbin",
+    metaDescription:
+      "Precision sheet metal fabrication in Melbourne — laser-cut holes, press brake fit and powder-coat allowance from Moorabbin. Enclosures, chassis and batches. Quotes in 24 hours.",
+    publishedAt: "2026-11-27T04:00:00.000Z",
     isPublished: true,
   },
 ];
