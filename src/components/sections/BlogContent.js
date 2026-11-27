@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Button from "@/components/ui/Button";
 
 const IMAGE_BLOCK = /^!\[([^\]]*)\]\(([^)]+)\)$/;
 
@@ -20,6 +21,10 @@ function parseBlocks(content) {
           src: imageMatch[2],
           key: index,
         };
+      }
+
+      if (trimmed === "[quote-cta]") {
+        return { type: "cta", key: index };
       }
 
       if (trimmed.startsWith("## ")) {
@@ -105,6 +110,30 @@ export default function BlogContent({ content }) {
   return (
     <div className="space-y-5">
       {blocks.map((block) => {
+        if (block.type === "cta") {
+          return (
+            <aside
+              key={block.key}
+              className="my-8 rounded-2xl border border-brand-red/20 bg-[#f7f4f2] px-5 py-6 sm:px-7 sm:py-7"
+            >
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-red">
+                Quote in 24 hours
+              </p>
+              <p className="mt-2 text-[1.15rem] font-extrabold leading-snug text-ink sm:text-xl">
+                Send drawings for a custom enclosure quote
+              </p>
+              <p className="mt-2 text-[15px] leading-relaxed text-ink-4/70">
+                PDF, DXF, DWG or STEP — laser cut, bent, welded and powder coated in Moorabbin.
+              </p>
+              <div className="mt-5">
+                <Button href="/contact" variant="primary" size="md" className="w-full sm:w-auto">
+                  Request a Quote
+                </Button>
+              </div>
+            </aside>
+          );
+        }
+
         if (block.type === "h2") {
           return (
             <h2

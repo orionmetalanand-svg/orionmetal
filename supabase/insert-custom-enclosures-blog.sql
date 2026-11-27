@@ -51,11 +51,17 @@ Enclosures are packed and dispatched to Melbourne, Victoria, and nationally.
 
 ![In-house powder coating booth at Orion Metal Industries Moorabbin — durable factory finish for custom metal enclosures](/images/services/powder-coating-booth.jpeg)
 
+[quote-cta]
+
 ## What to include in your enclosure brief
 
 Include overall external dimensions, wall thickness, aperture positions, material, powder coat colour code, quantity and delivery date. Send drawings to info@orionmetalindustries.com.au or via the contact form.
 
 ## Request a quote
+
+[quote-cta]
+
+Send your drawings via our [contact form](/contact). Include material, dimensions, colour and quantity. We return a quote within 24 hours.
 
 **Orion Metal Industries Pty Ltd**
 **1A Bibby Ct, Moorabbin VIC 3189, Australia**

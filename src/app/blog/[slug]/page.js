@@ -245,7 +245,15 @@ export default async function BlogPostPage({ params }) {
         )}
       </article>
 
-      <CTASection />
+      {post.slug === "custom-sheet-metal-enclosures-melbourne" ? (
+        <CTASection
+          title="Need a custom enclosure fabricated?"
+          description="Send DXF, DWG, STEP or PDF. We laser cut, bend, weld and powder coat in Moorabbin — quote within 24 hours."
+          primaryLabel="Send drawings — quote in 24 hours"
+        />
+      ) : (
+        <CTASection />
+      )}
     </>
   );
 }

@@ -488,6 +488,8 @@ Enclosures are packed and dispatched to Melbourne, Victoria, and nationally. For
 
 ![In-house powder coating booth at Orion Metal Industries Moorabbin — durable factory finish for custom metal enclosures](/images/services/powder-coating-booth.jpeg)
 
+[quote-cta]
+
 ## What to include in your enclosure brief
 
 To get an accurate quote, include the following:
@@ -532,6 +534,8 @@ Working with a **Moorabbin-based fabricator** for your custom enclosure means:
 - **AU standards** — fabricated to local drawings, Australian material grades and finish specs
 
 ## Request a quote
+
+[quote-cta]
 
 Send your drawings to [info@orionmetalindustries.com.au](mailto:info@orionmetalindustries.com.au) or use our [contact form](/contact). Include material, dimensions, colour and quantity. We return a quote within **24 hours**.
 
