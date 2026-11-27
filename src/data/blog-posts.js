@@ -881,9 +881,9 @@ Read more: [sheet metal fabrication near me — Moorabbin](/blog/sheet-metal-fab
       "sheet metal folding Melbourne",
       "metal bending south east Melbourne",
     ],
-    metaTitle: "Sheet Metal Bending & Folding Melbourne | Press Brake Moorabbin",
+    metaTitle: "Sheet Metal Bending Melbourne | Press Brake in Moorabbin",
     metaDescription:
-      "Sheet metal bending, folding and pressing in Moorabbin — press brake work for brackets, enclosure bodies and channels. One workshop with laser cutting. Quotes in 24 hours.",
+      "Press brake bending and sheet metal pressing in Melbourne — brackets, channels and enclosure bodies, folded at our Moorabbin workshop. Quotes within 24 hours.",
     publishedAt: "2026-10-17T00:00:00.000Z",
     isPublished: true,
   },
